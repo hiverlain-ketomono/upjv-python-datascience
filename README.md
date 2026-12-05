@@ -20,6 +20,7 @@ Python & Data Science réalisés sur Google Colab.
 | [td05](td05_enonce.ipynb) | Matplotlib,dictionnaires et Pandas| ✅
 | [td06](td06_enonce.ipynb)  |Logique,flux de contrôle et boucles   | ✅ |
 | [td07](td07_enonce.ipynb)  | Étude de cas et mini-projet  | ✅ |
+| [td08](td08_enonce.ipynb)  | pandas: agrégation et transformation  | ✅ |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
